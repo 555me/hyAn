@@ -1,0 +1,17 @@
+{
+  "status": 0,
+  "code": 0,
+  "msg": "",
+  "data": {
+    "cid": "2091",
+    "displayType": 1,
+    "title": "キャリア決済\\nキャンペーン",
+    "category": 4,
+    "header": "キャリア決済キャンペーン",
+    "content": "<p>現在、各キャリアにて「キャリア決済キャンペーン」を実施しております。<br/>キャンペーン期間中、『アークナイツ』にて「キャリア決済」で購入されるとキャリア各社のポイントやボーナスがもらえるキャンペーンとなります。<br/><span style=\"color:#c0392b\">※ キャンペーンの詳細は、公式HPより各キャリアのキャンペーン詳細サイトをご確認ください。</span><br/><strong>▼開催日時</strong><br/><span style=\"color:#d35400\">2026年12月1日（火）0:00 ~ 2027年1月12日（火）23:59</span><br/></p><hr/><p>今後とも『アークナイツ』をよろしくお願いいたします。<br/>『アークナイツ』運営チーム</p>",
+    "jumpLink": "",
+    "bannerImageUrl": "https://ark-jp-static-online.yo-star.com/announce/images/20200115/3ff4e01148f0abb084d9fb853cec9259.jpg",
+    "displayTime": "2026-12-01",
+    "updatedAt": 1796029786
+  }
+}
