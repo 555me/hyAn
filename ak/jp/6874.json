@@ -1,0 +1,17 @@
+{
+  "status": 0,
+  "code": 0,
+  "msg": "",
+  "data": {
+    "cid": "6874",
+    "displayType": 2,
+    "title": "購買部\\nオープン",
+    "category": 4,
+    "header": "",
+    "content": "",
+    "jumpLink": "https://shop.starfolio.co.jp/products/list?category_id=19&disp_number=2&available_purchase=1&ingame",
+    "bannerImageUrl": "https://ark-jp-static-online.yo-star.com/announce/images/20261218/c8245474e8e6dfc9bed25a02d2c3f416.png",
+    "displayTime": "2026-12-18",
+    "updatedAt": 1797567479
+  }
+}
